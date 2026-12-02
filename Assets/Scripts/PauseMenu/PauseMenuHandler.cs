@@ -9,6 +9,7 @@ public class PauseMenuHandler : MonoBehaviour
     [SerializeField] private GameObject altitudeGauge;
     [SerializeField] private GameObject crosshair;
     [SerializeField] private GameObject settingsPanel;
+    [SerializeField] private ShiftSystem shiftSystem;
 
     private PlayerInputActions inputActions;
     public bool isPaused = false;
@@ -81,7 +82,9 @@ public class PauseMenuHandler : MonoBehaviour
         playerAudio.PlayPauseCloseAudio();
 
         pauseMenuPanel.SetActive(false);
-        radar.SetActive(true);
+
+        if(shiftSystem.isRadarActive) radar.SetActive(true);
+        
         pipCam.SetActive(true);
         altitudeGauge.SetActive(true);
         crosshair.SetActive(true);

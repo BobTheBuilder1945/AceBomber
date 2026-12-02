@@ -11925,6 +11925,8 @@ MonoBehaviour:
   enemyRockets:
   - {fileID: 1016693303}
   - {fileID: 1981799878}
+  isRadarActive: 1
+  isThermalActive: 0
 --- !u!4 &1035325816
 Transform:
   m_ObjectHideFlags: 0
@@ -12340,6 +12342,7 @@ MonoBehaviour:
   altitudeGauge: {fileID: 774145983}
   crosshair: {fileID: 1735251221}
   settingsPanel: {fileID: 628461842}
+  shiftSystem: {fileID: 1035325815}
   isPaused: 0
 --- !u!4 &1067510920
 Transform:

@@ -13,13 +13,13 @@ public class ShiftSystem : MonoBehaviour
     [SerializeField] private GameObject[] enemyRockets;
 
     private PlayerInputActions inputActions;
-    private bool isRadarActive = true;
-    private bool isThermalActive = false;
+    public bool isRadarActive = true;
+    public bool isThermalActive = false;
 
     void Awake()
     {
         thermalRenderObj.SetActive(false);
-        
+
         inputActions = new PlayerInputActions();
 
         inputActions.Player.ShiftSystem.performed += ctx => HandleShift();
