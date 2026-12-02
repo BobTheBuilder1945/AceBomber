@@ -18,6 +18,8 @@ public class ShiftSystem : MonoBehaviour
 
     void Awake()
     {
+        thermalRenderObj.SetActive(false);
+        
         inputActions = new PlayerInputActions();
 
         inputActions.Player.ShiftSystem.performed += ctx => HandleShift();

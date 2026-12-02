@@ -48,8 +48,11 @@ public class DroneController : MonoBehaviour
 
     void Start()
     {
-        Cursor.visible = false;
-        Cursor.lockState = CursorLockMode.Locked;
+        if(!TutorialHandler.isTutorialActive)
+        {
+            Cursor.visible = false;
+            Cursor.lockState = CursorLockMode.Locked;
+        }
 
         crosshair = GameObject.FindGameObjectWithTag("Crosshair");
         pauseMenu = GameObject.FindGameObjectWithTag("PauseMenu").GetComponent<PauseMenuHandler>();

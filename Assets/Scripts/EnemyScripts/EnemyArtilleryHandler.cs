@@ -70,13 +70,13 @@ public class EnemyArtilleryHandler : MonoBehaviour
         isRespawning = false;
     }
 
-    private void OnDrawGizmos()
-    {
-        Gizmos.color = Color.red;
+    // private void OnDrawGizmos()
+    // {
+    //     Gizmos.color = Color.red;
 
-        Gizmos.DrawWireSphere(
-            transform.position + offset,
-            fovRadius
-        );
-    }
+    //     Gizmos.DrawWireSphere(
+    //         transform.position + offset,
+    //         fovRadius
+    //     );
+    // }
 }
